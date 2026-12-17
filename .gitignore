@@ -1,0 +1,36 @@
+# Local environments, generated files and credentials
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env*
+.DS_Store
+build/
+dist/
+.pytest_cache/
+*.key
+*.pem
+
+# Keep data, run outputs, weights and manuscripts outside the source tree
+data/
+outputs/
+checkpoints/
+*.csv
+*.xlsx
+*.json*
+*.dcm
+*.nii*
+*.jpg
+*.jpeg
+*.png
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pdf
+*.tex
+*.docx
+*.zip
